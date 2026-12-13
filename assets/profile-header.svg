@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Kanithi Satya Sathvik — Engineering thoughtful systems</title>
+  <desc id="desc">A calm light-blue banner with a subtle technical grid, soft geometric shapes, and a concise engineering tagline.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F5FAFF"/>
+      <stop offset="1" stop-color="#DCEEFF"/>
+    </linearGradient>
+    <linearGradient id="orb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#B9D9F2" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#7EADD2" stop-opacity=".18"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#8FB6D5" stroke-opacity=".18" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="28" fill="url(#grid)"/>
+  <circle cx="1030" cy="80" r="210" fill="url(#orb)"/>
+  <circle cx="1100" cy="300" r="150" fill="#B9D9F2" opacity=".25"/>
+  <path d="M850 0C920 80 930 180 860 360" fill="none" stroke="#78A8CF" stroke-opacity=".35" stroke-width="2"/>
+  <path d="M910 0C980 80 990 180 920 360" fill="none" stroke="#78A8CF" stroke-opacity=".22" stroke-width="2"/>
+  <g fill="#294B68">
+    <text x="76" y="130" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="600" letter-spacing="3">KANITHI SATYA SATHVIK</text>
+    <text x="76" y="202" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="48" font-weight="700" letter-spacing="-1.5">Engineering thoughtful systems.</text>
+    <text x="78" y="250" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" fill="#52728C">AI systems  ·  Backend engineering  ·  Developer tooling</text>
+  </g>
+  <g transform="translate(78 292)" fill="none" stroke="#4D83AD" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m0 0 7 7 14-16"/>
+  </g>
+  <text x="112" y="298" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" fill="#52728C">Curious by nature. Careful by design.</text>
+</svg>

@@ -118,21 +118,23 @@ Python · FastAPI · ClickHouse · MCP · Gemini · React · Docker
 
 ---
 
-## More experiments
+## Other projects
 
-| Project | Focus |
+A mix of full-stack products, applied AI systems, and machine-learning experiments.
+
+| Project | What I explored |
 |---|---|
-| **Trao — AI Interview Prep Kit** | Full-stack interview prep · authentication · REST APIs · Vercel / Render |
-| **SniperThink Voice AI** | WebRTC · Silero VAD · Faster-Whisper · LLM fallback chain |
-| **CogniNest AI** | Text-to-SQL · FastAPI · SELECT-only validation · Plotly |
-| **TwinMind Pro** | Live meeting transcription · Whisper · contextual suggestions |
-| **AI Resume Screening** | TF-IDF · cosine similarity · resume matching |
-| **Insurance Risk Analytics** | Python · Pandas · SQL · Power BI |
-| **Heart Disease Prediction** | Machine learning classification |
-| **AQI Forecasting** | Regression · time-series forecasting |
-| **Thyroid Disease Classification** | XGBoost · SVM |
+| **[Trao — AI Interview Prep Kit](https://github.com/Sathvik2005/Trao--The-AI-Interview-Prep-Kit)** · [Live app](https://trao-the-ai-interview-prep-kit.vercel.app) | Full-stack interview preparation, company research, editable study kits, authentication, persistent data, and deployed APIs. |
+| **[SniperThink Voice AI](https://github.com/Sathvik2005/realtime-voice-ai-infrastructure-SniperThink)** | Real-time WebRTC conversations, Silero VAD, Faster-Whisper, streaming TTS, and an OpenAI → Ollama → rules fallback chain. |
+| **[CogniNest AI — Text-to-SQL](https://github.com/Sathvik2005/AI-powered-Natural-Language-to-SQL-system-using-Vanna-2.0-COGNINEST-AI)** | Natural-language database queries with Vanna 2.0 and FastAPI, SELECT-only validation, and Plotly charts. Resume-reported evaluation: 19/20 questions. |
+| **[TwinMind Pro — Meeting Copilot](https://github.com/Sathvik2005/AI-powered-meeting-assistant-with-live-suggestions-and-chat-interface-Twinmind)** | Live transcription with Whisper, contextual meeting suggestions, chat, and session export. |
+| **[AI Resume Screening](https://github.com/Sathvik2005/Ai-resume-screening-system-using-python-and-streamlit-aicte-)** | Resume matching with TF-IDF and cosine similarity. Resume-reported evaluation: 200+ resumes and 60% less shortlisting time. |
+| **[Heart Disease Classification](https://github.com/Sathvik2005/Heart_disease_classification)** | Supervised classification using clinical attributes from the Cleveland heart-disease dataset. |
+| **[AQI Forecasting](https://github.com/Sathvik2005/Air-Quality-Index-Prediction-aicte-)** | Air-quality prediction using regression and machine-learning models. |
+| **[Thyroid Classification](https://github.com/Sathvik2005/Thyroid-Classification)** | Classification experiments using XGBoost and SVM. |
+| **Insurance Risk Analytics** | Exploratory analysis of one million simulated insurance records using Python, Pandas, SQL, and Power BI. |
 
-*Metrics for earlier experiments are reported in my project notes and resume; they are not independent benchmark claims.*
+*Performance figures for the earlier projects are reported in my resume/project notes and are not independent benchmark claims. The project links above point to the public repositories I could verify.*
 
 ## Engineering principles
 

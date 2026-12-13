@@ -19,11 +19,11 @@
 
 ## Hey, I'm Sathvik 👋
 
-I'm a **Software Development Engineer I at Logikality**, interested in the space where AI systems meet dependable software engineering.
+I'm a **Software Development Engineer I at Logikality**, working across software quality, backend workflows, and AI-enabled products.
 
-I like building things that do more than produce an impressive demo: systems that can explain their decisions, handle failure honestly, and make it possible to trace how an output came to be.
+I enjoy the space where intelligent models meet dependable software engineering. The interesting part isn't just getting a model to produce an answer — it's building the surrounding system so that answer can be checked, traced, tested, and handled safely when things go wrong.
 
-My current rabbit holes include **document intelligence, agent architectures, AI evaluation, backend systems, and developer tooling**.
+Lately, I've been spending a lot of time on **document intelligence, agent architectures, AI evaluation, backend systems, and developer tooling**.
 
 A few things I care about:
 
@@ -35,14 +35,15 @@ A few things I care about:
 
 ## What I work with
 
-| Area | Tools |
+| Area | Tools and concepts |
 |---|---|
-| **Languages** | Python, TypeScript, SQL |
-| **Backend** | FastAPI, Node.js, Express, PostgreSQL, SQLAlchemy, Alembic |
-| **AI & LLM** | LangGraph, Anthropic SDK, Amazon Bedrock, Tavily, pgvector, Titan Embeddings |
-| **Frontend** | React, Next.js, Vite, Tailwind CSS |
-| **Testing** | pytest, Vitest, React Testing Library, pytest-postgresql, chdb |
-| **Infrastructure & data** | Docker Compose, Vercel, Cloud Run, ClickHouse |
+| **Languages** | Python, TypeScript, JavaScript, Java, SQL |
+| **Backend** | FastAPI, Flask, Node.js, Express, REST APIs |
+| **AI & LLM** | RAG, LangGraph, Anthropic SDK, Amazon Bedrock, Transformers, Hugging Face, embeddings, semantic search, agents |
+| **Machine learning** | scikit-learn, PyTorch, TensorFlow, XGBoost, classification, regression, model evaluation |
+| **Frontend** | React, Next.js, Vite, Streamlit, HTML, CSS |
+| **Data & storage** | PostgreSQL, MySQL, SQLite, pgvector, FAISS, ChromaDB, ClickHouse |
+| **Testing & tooling** | pytest, Vitest, Playwright, Supertest, React Testing Library, Git, Docker |
 
 ## Things I've been building
 
@@ -116,6 +117,24 @@ A five-agent analytics system using ClickHouse as the source of truth for viewer
 
 ---
 
+## More things I've built
+
+A selection of earlier projects exploring different parts of applied AI and full-stack engineering.
+
+| Project | What it explores |
+|---|---|
+| **Trao — AI Interview Prep Kit** | Full-stack interview preparation platform with authentication, user-owned data, REST APIs, schema validation, automated tests, and Vercel/Render deployment. |
+| **SniperThink Voice AI** | Real-time voice conversations using WebRTC, Silero VAD, Faster-Whisper ASR, and an LLM fallback chain. The project reported sub-800 ms response latency. |
+| **CogniNest AI — Text-to-SQL** | Natural-language database querying with Vanna 2.0 and FastAPI, SELECT-only query validation, and Plotly charts. Reported 19/20 passing evaluation questions. |
+| **TwinMind Pro — Meeting Copilot** | Live meeting transcription with Whisper Large V3 and Llama 3.3 70B, contextual suggestions, chat, and JSON export. |
+| **AI Resume Screening** | TF-IDF and cosine-similarity matching evaluated on 200+ resumes; reported a 60% reduction in shortlisting time. |
+| **Insurance Risk Analytics** | Analysis of one million simulated insurance records using Python, Pandas, SQL, and Power BI. |
+| **Heart Disease Prediction** | ML classification experiments on 1,000+ records; reported 90% accuracy. |
+| **AQI Forecasting** | Regression and time-series forecasting on three years of air-quality data; reported 85% forecasting accuracy. |
+| **Thyroid Disease Classification** | XGBoost and SVM experiments on 3,500+ records; reported 92% classification accuracy. |
+
+*Metrics above are project-reported results from my project notes/resume, not independent benchmark claims.*
+
 ## How I think about engineering
 
 > **Evidence grounds. Rules control. Models interpret.**
@@ -128,17 +147,35 @@ A five-agent analytics system using ClickHouse as the source of truth for viewer
 
 **Be precise about what is real.** Mock providers, synthetic data, incomplete integrations, and production deployments should be labelled honestly.
 
+## Experience
+
+**Software Development Engineer I · Logikality**
+
+Working on software workflows around document intelligence and quality engineering.
+
+- Translating product and business rules into testable scenarios.
+- Building and maintaining Playwright-based end-to-end test coverage.
+- Investigating reproducible defects across document workflows and application behaviour.
+- Contributing to QA strategy, product clarifications, and engineering demos.
+
+## Education
+
+**B.Tech — Computer Science and Engineering (AI & ML)**  
+VIT-AP University · 2022–2026  
+CGPA: **8.45 / 10**
+
+## Certifications & community
+
+- Oracle Cloud Infrastructure 2025 — Generative AI Certified Professional.
+- Complete AI & Machine Learning, Data Science Bootcamp — Udemy.
+- AI Coder: Complete Claude Code & Coding Agents Course — Udemy.
+- Machine Learning Club, VIT-AP — supported AI workshops, peer learning, and collaborative mini-projects.
+
 ## Outside the terminal 🎧
 
 I enjoy cinema, anime, history, music, sketching, badminton, cooking, and exploring unfamiliar places. I'm usually curious about how things work — whether that's a software system, a film, or a place I've never visited.
 
 Currently trying to get a little better at building, communicating, and making time for life outside the screen.
-
-## A little more
-
-- **Role:** Software Development Engineer I · Logikality
-- **Education:** B.Tech, Computer Science & Engineering (AI & ML) · VIT-AP University
-- **Interests:** AI systems · Backend engineering · Document intelligence · Evaluation
 
 If you're building something thoughtful around AI, reliable systems, or developer tools, I'd be happy to connect.
 

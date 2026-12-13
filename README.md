@@ -3,9 +3,15 @@
 <div align="center">
   <img src="assets/profile-header.svg" alt="Kanithi Satya Sathvik — Engineering thoughtful systems" width="100%" />
   <p><em>Curious by nature. Careful by design. Always building.</em></p>
-  <a href="https://www.linkedin.com/in/kanithi-satya-sathvik-2b3452252/">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:kanithisathvik@gmail.com">Email</a>
+  <p>
+    <a href="https://satya-sathvik-portifolio.vercel.app/"><strong>Portfolio ↗</strong></a>
+    &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/kanithi-satya-sathvik-2b3452252/">LinkedIn</a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/Sathvik2005">GitHub</a>
+    &nbsp;·&nbsp;
+    <a href="mailto:kanithisathvik@gmail.com">Email</a>
+  </p>
 </div>
 
 ---
@@ -22,6 +28,16 @@ Currently exploring **document intelligence, agent architectures, AI evaluation,
 - ✓ Deterministic checks around probabilistic systems.
 - ✓ Clear contracts, observable workflows, and useful tests.
 - ✓ Honest engineering: prototypes, mocks, and production are not the same thing.
+
+## Explore my work
+
+My portfolio brings together my projects, experiments, and engineering journey.
+
+<div align="center">
+  <a href="https://satya-sathvik-portifolio.vercel.app/">
+    <img src="https://img.shields.io/badge/VISIT_MY_PORTFOLIO-Explore_projects_%26_work-294B68?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit my portfolio"/>
+  </a>
+</div>
 
 ## My toolkit
 
@@ -138,5 +154,11 @@ Outside the terminal, I'm into **cinema, anime, history, music, sketching, badmi
 ---
 
 <div align="center">
+  <a href="https://satya-sathvik-portifolio.vercel.app/"><strong>Portfolio</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/kanithi-satya-sathvik-2b3452252/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:kanithisathvik@gmail.com">Get in touch</a>
+  <br/><br/>
   <sub>Made with curiosity, care, and probably too many test cases. 💙</sub>
 </div>
